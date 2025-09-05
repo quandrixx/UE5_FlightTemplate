@@ -1,8 +1,18 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.6",
+	"EngineAssociation": "22CEF0A8-798C-4C29-85AA-6D775B0EE5C3",
 	"Category": "",
 	"Description": "",
+	"Modules": [
+		{
+			"Name": "FlightShooterGame",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"Engine"
+			]
+		}
+	],
 	"Plugins": [
 		{
 			"Name": "ModelingToolsEditorMode",
